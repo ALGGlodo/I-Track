@@ -1,0 +1,113 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+  /* Base */
+  --color-white: #ffffff;
+  --color-surface: #f5f7fa;        /* soft off-white for cards/sections */
+  --color-border: #dde3ec;
+
+  /* Navy (primary — structure, headers, nav, primary text) */
+  --color-navy-900: #0b1d3a;
+  --color-navy-700: #14315c;
+  --color-navy-500: #2c5aa0;
+
+  /* Green (accent — income, positive states, CTAs) */
+  --color-green-600: #1b8a5a;
+  --color-green-400: #3ddc84;
+
+  /* Supporting accent — needed for "over budget" / alerts,
+     since white+navy+green has no natural warning color */
+  --color-alert: #e0524d;
+
+  /* Text */
+  --color-text: #14213d;
+  --color-text-muted: #5b6b82;
+
+  /* Fonts */
+  --font-display: 'Archivo', sans-serif;   /* headings, numbers-as-hero */
+  --font-body: 'Inter', sans-serif;        /* body text, labels */
+  --font-mono: 'IBM Plex Mono', monospace; /* amounts, tabular data */
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.hero{
+    padding: 40px 20px;
+    font-family: var(--font-body);
+}
+
+.hero-headings{
+    margin-bottom: 24px;
+}
+
+.greetings{
+    display: block;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--color-text);
+    margin-bottom: 8px;
+}
+
+.description{
+    color: var(--color-text-muted);
+    font-size: 16px;
+}
+
+.balance-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-radius: 20px;
+    padding: 28px;
+    background: linear-gradient(135deg, var(--color-navy-900) 0%, var(--color-green-600) 100%);
+    box-shadow: 0 12px 24px -8px rgba(11, 29, 58, 0.35);
+}
+
+.balance-box{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.balance-label{
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    font-family: var(--font-body);
+}
+
+.balance-amount{
+    color: var(--color-white);
+    font-family: var(--font-mono);
+    font-size: 38px;
+    font-weight: 600;
+}
+
+.monthly-salary{
+    color:  rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.card-brand-icon{
+    font-size: 50px;
+    color: rgba(255, 255, 255, 0.85);
+    flex-shrink: 0;
+}
